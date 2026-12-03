@@ -1,0 +1,11 @@
+# Core Deep Learning & Computer Vision
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.40.0
+safetensors>=0.4.0
+
+# Image Processing & UI
+pillow>=10.0.0
+streamlit>=1.30.0
+pandas>=2.0.0
+altair>=5.0.0

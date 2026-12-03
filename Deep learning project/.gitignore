@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.streamlit/secrets.toml
+.env
+venv/
+.venv/
+# macOS unnecessary files
+.DS_Store
+__MACOSX/
+._*
+
+# Python files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model files (ignore if too large)
+# *.h5
+# *.keras
